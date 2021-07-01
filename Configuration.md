@@ -1,3 +1,5 @@
+⚠ If you have not already done so, [set up a key binding](https://github.com/jrdmellow/ESOPie/wiki/Getting-Started#-do-this-first) for at least one ring!
+
 ## 💍 Create some Rings
 ESOPie is all about rings of slots. Rings can be either be nested or be directly bound to a key.
 
