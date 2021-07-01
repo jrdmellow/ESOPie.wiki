@@ -9,13 +9,14 @@ Slots are the core of ESOPie. Every slot will execute an action. There are many 
 Some built-in actions supported by ESOPie are;
 
 * Open a sub-ring
-* Do an emote
-* Use a momento or tool
+* Do an Emote
+* Use a Momento or Tool
 * Summon an Assistant or Companion
 * Change your active Mount
 * Change your active Non-Combat Pet
 * Change your active Costume
 * Change your active Polymorph
+* Teleport to your Primary Home
 * Execute a slash command (this can be used to interact with other addons)
 * Execute Lua code (⚠ *Use with discretion! Never use code from another source if you don't trust it!*)
 
