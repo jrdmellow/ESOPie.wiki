@@ -1,7 +1,7 @@
 # What is ESOPie?
 ESOPie is a radial action-binding addon inspired by the WoW addon [OPie by cfxfox](https://www.townlong-yak.com/addons/opie).
 
-![ESOPie Ring Example](img/ringpreview.png)
+![ESOPie Ring Example](images/ringpreview.png)
 
 ESOPie provides up to 6 bindings to display rings of up to 12 usable slots much like the Quickslot feature with a few differences and advantages;
 * ESOPie activates the slotted action immediately upon releasing the binding key. You do not press another key to activate the slot!
