@@ -13,3 +13,9 @@ ESOPie provides up to 6 bindings to display rings of up to 12 usable slots much 
 Navigating ESOPie rings can be FAST.
 
 ESOPie is **NOT** a replacement for the Quickslot ring. It is a very convenient way to free up slots in your Quickslot ring for more important slotable items.
+
+## ❤ Contributors
+Special thanks to some people that have provided feedback during the development of this addon.
+
+* PenguinAirborne
+* bubbarush
