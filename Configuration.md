@@ -28,3 +28,10 @@ Select an action for the slot to perform when activated. One of the submenus bel
 
 ## 🎬 Slot Actions
 Several slot actions are supported. Most actions should be self-explanatory, however there is one special action that may be confusing at first; `Open Subring` actions will do nothing when activated, instead they must be clicked with Left Mouse while the bound key or button remains held. The displayed ring will close and the subring will take its place. Releasing the binding will activate a selected action within the subring as normal.
+
+## 🖼 Slot Icons
+Each slot can have their own icon. You can browse through some preset icons in the slot configuration menu though be warned, opening the icon browser will cause a long pause while the textures are loaded.
+
+Alternatively, if you know the path of the icon you wish to use, you can input it manually into the `Icon Path` textbox. A full list of the available textures can be found [here](https://wiki.esoui.com/Texture_List) or you can use [Black Book Browser](https://www.esoui.com/downloads/info2532-BlackBookBrowser.html) to search and preview all textures directly from the game files.
+
+Lastly, there is a special case for Automatic icons. Simply clear the textbox or select the Gears icon from the browser (it should be the first in the list). When this icon is used, ESOPie will attempt to resolve the correct icon based on the collectible pointed to by the slot's action data. If the icon cannot be resolved, the default icon will be used instead.
