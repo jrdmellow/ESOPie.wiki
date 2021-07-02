@@ -19,3 +19,7 @@ Special thanks to some people that have provided feedback during the development
 
 * PenguinAirborne
 * bubbarush
+* sirinsidiator
+  * [LibAddonMenu](https://www.esoui.com/downloads/info7-LibAddonMenu.html)
+  * [LibDebugLogger](https://www.esoui.com/downloads/info2275-LibDebugLogger.html)
+* Calamath's [Shortcut Pie Menu](https://www.esoui.com/downloads/info3088-CalamathsShortcutPieMenu.html) (referenced for ZO_RadialMenu extension)
